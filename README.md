@@ -95,5 +95,8 @@ Use a service account with only Pub/Sub Publisher rights for the edge device. Ne
 ## Licence
 Code: MIT ([`LICENSE`](LICENSE)). Data: see the Data section.
 
-## Author
-Muzammal Hussain, Software Engineer, Data Scientist and AI Researcher · [GitHub](https://github.com/MHKhan50)
+## Authors
+
+**Muzammal Hussain**
+
+Software engineer, data scientist and AI researcher based in Glasgow, United Kingdom (ORCID: [0009-0001-2570-5686](https://orcid.org/0009-0001-2570-5686)).
